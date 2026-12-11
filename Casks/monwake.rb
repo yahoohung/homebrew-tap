@@ -1,6 +1,6 @@
 cask "monwake" do
-  version "1.5.0"
-  sha256 "a3a2cdf9778aeb47a81d32af34f03943b443d560eb567a70a3d7e7c0a0daf353"
+  version "1.6.0"
+  sha256 "998b69824dff98ae74eb4a2d42d60efcac2dc97152fde2847a66a9099236ab21"
 
   url "https://github.com/yahoohung/MonWake/releases/download/v#{version}/MonWake-#{version}-arm64.dmg"
   name "MonWake"

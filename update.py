@@ -35,7 +35,7 @@ cask.write_text(f'''cask "monwake" do
   homepage "https://github.com/yahoohung/MonWake"
 
   depends_on arch: :arm64
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
 
   app "MonWake.app"
 
